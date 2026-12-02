@@ -1,1 +1,9 @@
 body{font:16px/1.6 -apple-system,system-ui,sans-serif;margin:0;color:#222;background:#fff}@media(prefers-color-scheme:dark){body{color:#ddd;background:#111}a{color:#8ab4ff}}main{max-width:42rem;margin:0 auto;padding:1rem}h2{margin-top:1.6rem;font-size:1.15rem}
+
+.hero{text-align:center;padding:1.5rem 0}.hero img{border-radius:22%}.hero .name{margin:.5rem 0 0;font-weight:600}h1{font-size:1.9rem;line-height:1.25;margin:.4rem 0}
+.cta{display:inline-block;margin:.8rem 0;padding:.6rem 1.2rem;border:1px solid currentColor;border-radius:2rem;font-weight:600}
+.shots{display:flex;gap:.75rem;overflow-x:auto;list-style:none;margin:0;padding:0 0 .75rem;scroll-snap-type:x mandatory}.shots li{flex:0 0 auto;scroll-snap-align:start}.shots img{display:block;width:180px;height:auto;border-radius:12px}
+.feats section{margin-top:1.2rem}.feats h3{margin:0 0 .2rem}.feats p{margin:0}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid #8886;font-size:.9rem}
+a{color:#0b57d0}a:focus-visible,.shots:focus-visible{outline:3px solid #f90;outline-offset:2px}
+@media(prefers-color-scheme:dark){a{color:#8ab4ff}}
